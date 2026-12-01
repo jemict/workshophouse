@@ -1,139 +1,227 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Admissions &amp; Contact | Workshop House CIC</title>
-  <meta name="description" content="Get in touch with Workshop House CIC to arrange an unhurried discovery visit, register for a community place, or submit a statutory referral.">
+  <meta name="description" content="Get in touch with Workshop House CIC to discuss studio-based sessions, supported remote learning packages or blended provision.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Outfit:wght@400;500;600&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <link rel="icon" type="image/png" href="favicon.png">
+
+  <style>
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1.5rem;
+    }
+
+    .studio-details-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.5rem 2rem;
+    }
+
+    .enquiry-iframe {
+      display: block;
+      width: 100%;
+      height: 1800px;
+      border: none;
+      border-radius: 12px;
+    }
+
+    .contact-email {
+      color: #C0684E;
+      overflow-wrap: anywhere;
+    }
+
+    @media (max-width: 768px) {
+      .studio-details-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .enquiry-form-card {
+        padding: 12px;
+      }
+
+      .enquiry-iframe {
+        height: 2100px;
+      }
+    }
+  </style>
 </head>
+
 <body>
+
 <div style="background-color: #EFECE6; color: #2B2D42; text-align: center; padding: 10px 16px; font-size: 0.95rem; font-weight: 500; border-bottom: 1px solid #E2DED6;">
-  🌱 <strong>Studio in development:</strong> We are actively securing our Redditch premises and grant funding! 
-  Help co-design our maker space by <a href="https://forms.cloud.microsoft/r/ekdyvqJRi8" target="_blank" style="color: #C86D51; text-decoration: underline; font-weight: 600;">taking our 3-minute community survey</a>.
+  🌱 <strong>Studio in development:</strong> We are actively securing our Redditch premises and grant funding!
+  Help co-design our maker space by
+  <a href="https://forms.cloud.microsoft/r/ekdyvqJRi8" target="_blank" rel="noopener noreferrer" style="color: #C86D51; text-decoration: underline; font-weight: 600;">taking our 3-minute community survey</a>.
 </div>
-  <header>
-    <div class="nav-container">
-      <a href="index.html" class="brand" title="Workshop House Home">
-        <img src="logo.jpg" alt="Workshop House Logo" class="brand-icon-img" style="height: 48px; width: auto; max-width: 180px; display: block;">
-        <div class="brand-text">
-          <h1>WORKSHOP HOUSE CIC</h1>
-          <span>CREATIVE ENTERPRISE &amp; MAKER STUDIO</span>
-        </div>
-      </a>
 
-      <!-- Pure CSS Hamburger Toggle -->
-      <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
-      <label for="nav-toggle" class="menu-toggle" aria-label="Open Navigation Menu">
-        <span></span>
-        <span></span>
-        <span></span>
-      </label>
+<header>
+  <div class="nav-container">
+    <a href="index.html" class="brand" title="Workshop House Home">
+      <img src="logo.jpg" alt="Workshop House Logo" class="brand-icon-img" style="height: 48px; width: auto; max-width: 180px; display: block;">
+      <div class="brand-text">
+        <h1>WORKSHOP HOUSE CIC</h1>
+        <span>CREATIVE ENTERPRISE &amp; MAKER STUDIO</span>
+      </div>
+    </a>
 
-      <nav>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="pathways.html">Pathways</a></li>
-          <li><a href="maker-products.html">Maker Products</a></li>
-          <li><a href="safeguarding.html">Safeguarding &amp; Policies</a></li>
-           <li><a href="support-us.html">Support Us</a></li>
-          <li><a href="contact.html" class="btn-nav">Admissions &amp; Contact</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+    <!-- Pure CSS Hamburger Toggle -->
+    <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
+    <label for="nav-toggle" class="menu-toggle" aria-label="Open Navigation Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
 
-  <main class="container">
-    <div class="page-title">
-      <h2>Gentle Admissions &amp; Enquiries</h2>
-      <p style="max-width: 1000px;">We know exploring new environments after school-related distress takes immense courage. Our 4-step onboarding journey is unhurried, low-demand, and transparent.</p>
-    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="pathways.html">Pathways</a></li>
+        <li><a href="maker-products.html">Maker Products</a></li>
+        <li><a href="safeguarding.html">Safeguarding &amp; Policies</a></li>
+        <li><a href="support-us.html">Support Us</a></li>
+        <li><a href="contact.html" class="btn-nav">Admissions &amp; Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
 
-    <div class="onboarding-steps">
-      <div class="step-box">
-        <div class="step-num">01</div>
-        <h4>Initial Conversation</h4>
-        <p>An informal phone call or Teams chat with parents or caseworkers to discuss sensory profiles, interests, and needs.</p>
-      </div>
-      <div class="step-box">
-        <div class="step-num">02</div>
-        <h4>Door-Open Visit</h4>
-        <p>A quiet, zero-demand walk-through outside learner hours. The young person can look around, touch materials, or just sit quietly.</p>
-      </div>
-      <div class="step-box">
-        <div class="step-num">03</div>
-        <h4>Low-Demand Taster</h4>
-        <p>A short practical trial making a personalised craft or print piece alongside staff to assess nervous system comfort.</p>
-      </div>
-      <div class="step-box">
-        <div class="step-num">04</div>
-        <h4>Agreed Placement</h4>
-        <p>Confirming part-time schedule (1 to 7 sessions weekly, strictly under 15 hours) via Local Authority agreement or EHE community desk.</p>
-      </div>
+<main class="container">
+
+  <div class="page-title">
+    <h2>Gentle Admissions &amp; Enquiries</h2>
+    <p style="max-width: 1000px;">
+      We know exploring new environments after school-related distress takes immense courage. Our 4-step onboarding journey is unhurried, low-demand, and transparent.
+    </p>
+  </div>
+
+  <div class="onboarding-steps">
+
+    <div class="step-box">
+      <div class="step-num">01</div>
+      <h4>Initial Conversation</h4>
+      <p>An informal phone call or Teams chat with parents or caseworkers to discuss sensory profiles, interests, and needs.</p>
     </div>
 
-    <div class="contact-grid">
-      <div class="form-card">
-        <h3 style="font-family:'Montserrat', sans-serif; margin-bottom:1rem; font-size:1.35rem; color:var(--slate);">Send an Enquiry or Referral</h3>
-        <p style="color:var(--slate-light); font-size:0.9rem; margin-bottom:1.5rem;">
-          Whether you are a parent exploring a community desk or a SENCo/Caseworker submitting a referral, get in touch below or email us directly at <strong>office@workshophouse.org.uk</strong>.
-        </p>
-        <form action="mailto:office@workshophouse.org.uk" method="POST" enctype="text/plain">
-          <div class="form-group">
-            <label for="name">Your Name</label>
-            <input type="text" id="name" name="Name" required placeholder="e.g. Sarah Jenkins">
-          </div>
-          <div class="form-group">
-            <label for="role">I am a...</label>
-            <select id="role" name="Role">
-              <option value="Parent/Carer">Parent / Carer</option>
-              <option value="SEN Caseworker">Local Authority SEN Caseworker</option>
-              <option value="School SENCo">School SENCo / Inclusion Lead</option>
-              <option value="Other">Other Community Professional</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label for="email">Contact Email</label>
-            <input type="email" id="email" name="Email" required placeholder="name@example.co.uk">
-          </div>
-          <div class="form-group">
-            <label for="phone">Contact Telephone</label>
-            <input type="tel" id="phone" name="Phone" placeholder="07xxx xxxxxx">
-          </div>
-          <div class="form-group">
-            <label for="message">How can we help?</label>
-            <textarea id="message" name="Message" rows="4" placeholder="Tell us about the young person (age, Key Stage, current schooling status, and interests)..."></textarea>
-          </div>
-          <button type="submit" class="btn-submit">Submit Enquiry</button>
-        </form>
-      </div>
+    <div class="step-box">
+      <div class="step-num">02</div>
+      <h4>Door-Open Visit</h4>
+      <p>A quiet, zero-demand walk-through outside learner hours. The young person can look around, touch materials, or just sit quietly.</p>
+    </div>
 
-      <div class="info-card">
-        <h4>Studio Details</h4>
+    <div class="step-box">
+      <div class="step-num">03</div>
+      <h4>Low-Demand Taster</h4>
+      <p>A short practical trial making a personalised craft or print piece alongside staff to assess nervous system comfort.</p>
+    </div>
+
+    <div class="step-box">
+      <div class="step-num">04</div>
+      <h4>Agreed Placement</h4>
+      <p>Confirming part-time schedule (1 to 7 sessions weekly, strictly under 15 hours) via Local Authority agreement or EHE community desk.</p>
+    </div>
+
+  </div>
+
+  <div class="contact-grid">
+
+    <!-- Studio and Contact Information -->
+
+    <div class="info-card">
+
+      <h4>Studio Details</h4>
+
+      <div class="studio-details-grid">
+
         <p><strong>Location:</strong> Redditch, Worcestershire</p>
-        <p><strong>Direct Line:</strong> To be confirmed (Pending launch)</p>
-        <p><strong>General Enquiries:</strong> office@workshophouse.org.uk</p>
-        <p><strong>Safeguarding &amp; DSL:</strong> safeguarding@workshophouse.org.uk</p>
-        <p><strong>Studio Operating Days:</strong> Monday to Thursday</p>
-        <p><strong>Session Blocks:</strong> Morning (10:00 to 12:00) &amp; Afternoon (13:00 to 15:00)</p>
-        
-        <hr style="border:0; border-top:1px solid var(--border); margin:1.5rem 0;">
-        <h4 style="font-size:1.05rem;">Privacy &amp; GDPR</h4>
-        <p style="font-size:0.85rem; color:#6B7280; line-height:1.5;">Your information is handled strictly in accordance with UK GDPR. Information shared is treated in confidence and used solely to assess placement fit.</p>
-      </div>
-    </div>
-  </main>
 
-  <footer id="site-footer"></footer>
-  <script>
-    fetch('footer.html')
-      .then(response => response.text())
-      .then(data => document.getElementById('site-footer').innerHTML = data);
-  </script>
+        <p><strong>Studio Operating Days:</strong> Monday to Thursday</p>
+
+        <p><strong>Direct Line:</strong> To be confirmed (Pending launch)</p>
+
+        <p><strong>Session Blocks:</strong> Morning (10:00 to 12:00) &amp; Afternoon (13:00 to 15:00)</p>
+
+        <p>
+          <strong>General Enquiries:</strong>
+          <a class="contact-email" href="mailto:office@workshophouse.org.uk">office@workshophouse.org.uk</a>
+        </p>
+
+        <p>
+          <strong>Safeguarding &amp; DSL:</strong>
+          <a class="contact-email" href="mailto:safeguarding@workshophouse.org.uk">safeguarding@workshophouse.org.uk</a>
+        </p>
+
+      </div>
+
+    </div>
+
+    <!-- Microsoft Expression of Interest Form -->
+
+    <div class="form-card enquiry-form-card">
+
+      <h3 style="font-family:'Montserrat', sans-serif; margin-bottom:1rem; font-size:1.35rem; color:var(--slate);">
+        Register Your Interest
+      </h3>
+
+      <p style="color:var(--slate-light); font-size:0.95rem; margin-bottom:1rem;">
+        Whether you are a parent/carer exploring opportunities for a young person, or an education professional considering a commissioned placement, we would love to hear from you.
+      </p>
+
+      <p style="color:var(--slate-light); font-size:0.95rem; margin-bottom:1.5rem;">
+        Register your interest in our planned studio-based sessions, supported remote learning packages or blended provision using the form below.
+      </p>
+
+      <iframe
+        class="enquiry-iframe"
+        title="Workshop House CIC – Expression of Interest"
+        src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=XlcvSzH-dkqKOBeVyjkMuoE9zrhAgqdGsU3kSP0-ntFURUYwMVlCMzYzRFdNUE1NVk1JQzhHOVFKWi4u&amp;embed=true"
+        width="100%"
+        height="1800"
+        allowfullscreen>
+      </iframe>
+
+      <p style="text-align:center; font-size:0.9rem; margin-top:1rem; color:var(--slate-light);">
+        Having difficulty viewing the form?
+        <a href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=XlcvSzH-dkqKOBeVyjkMuoE9zrhAgqdGsU3kSP0-ntFURUYwMVlCMzYzRFdNUE1NVk1JQzhHOVFKWi4u"
+           target="_blank"
+           rel="noopener noreferrer"
+           style="color:#C0684E; text-decoration:underline; font-weight:600;">
+          Open the form in a new window.
+        </a>
+      </p>
+
+      <hr style="border:0; border-top:1px solid var(--border); margin:1.5rem 0;">
+
+      <h4 style="font-size:1.05rem;">Privacy &amp; GDPR</h4>
+
+      <p style="font-size:0.85rem; color:#6B7280; line-height:1.5;">
+        Information provided through our expression of interest form will be used to respond to your enquiry and discuss potential provision. Where you have given separate consent, we may also contact you with updates about Workshop House CIC.
+      </p>
+
+      <p style="font-size:0.85rem; color:#6B7280; line-height:1.5;">
+        Please do not submit detailed medical information, confidential reports or safeguarding information through this form.
+      </p>
+
+    </div>
+
+  </div>
+
+</main>
+
+<footer id="site-footer"></footer>
+
+<script>
+  fetch('footer.html')
+    .then(response => response.text())
+    .then(data => document.getElementById('site-footer').innerHTML = data);
+</script>
 
 </body>
 </html>
